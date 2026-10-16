@@ -1,0 +1,6 @@
+[
+  { "id": 1, "animal": "Red-tailed hawk", "location": "Central Park, NYC", "count": 1, "date": "2025-03-08", "notes": "Circling over the Great Lawn." },
+  { "id": 2, "animal": "Eastern gray squirrel", "location": "Prospect Park, Brooklyn", "count": 6, "date": "2025-03-12", "notes": "" },
+  { "id": 3, "animal": "Great blue heron", "location": "Jamaica Bay Wildlife Refuge", "count": 2, "date": "2025-03-15", "notes": "Fishing in the shallows at low tide." },
+  { "id": 4, "animal": "Raccoon", "location": "Van Cortlandt Park, Bronx", "count": 1, "date": "2025-03-18", "notes": "Seen at dusk near the trail." }
+]

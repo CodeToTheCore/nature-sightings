@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Sightings</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Nature Sightings</h1>
+    <p>Log the wildlife you spot around the city.</p>
+    <dl class="stats" id="stats"></dl>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2 id="formTitle">Log a sighting</h2>
+      <form id="sightingForm" novalidate>
+        <input type="hidden" name="id">
+        <label>Animal
+          <input name="animal" required placeholder="Red-tailed hawk">
+        </label>
+        <label>Location
+          <input name="location" required placeholder="Central Park, NYC">
+        </label>
+        <div class="row">
+          <label>How many
+            <input name="count" type="number" min="1" value="1">
+          </label>
+          <label>Date
+            <input name="date" type="date">
+          </label>
+        </div>
+        <label>Notes
+          <textarea name="notes" rows="3" placeholder="What were they doing?"></textarea>
+        </label>
+        <p class="error" id="formError" role="alert"></p>
+        <div class="actions">
+          <button type="submit" id="submitBtn">Add sighting</button>
+          <button type="button" id="cancelBtn" class="secondary" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <div class="list-head">
+        <h2>Sightings</h2>
+        <input type="search" id="search" placeholder="Search animal, place, or notes" aria-label="Search sightings">
+      </div>
+      <ul class="sightings" id="sightings"></ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "nature-sightings",
+  "version": "1.0.0",
+  "description": "Log, edit, and search wildlife sightings. Express REST API with a vanilla JavaScript front end.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
