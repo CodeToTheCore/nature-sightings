@@ -1,3 +1,5 @@
+![nature-sightings banner](docs/banner.png)
+
 # Nature Sightings
 
 Log, edit, and search the wildlife you spot around the city. A full-stack app with an Express REST API and a vanilla JavaScript front end.
